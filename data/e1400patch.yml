@@ -353,26 +353,28 @@ elements:
   - id: shadowcadence
     name: Shadow Cadence (experimental)
     type: e1400patch_module
-    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowcadence-v0.1.0/shadowcadence-0.1.0.zip
-    sha256: 97c80ceb23f5b2a41f70b6a43de5546f974ac4b1d56933dfb018300d61814464
-    version: 0.1.0
+    url: https://github.com/it-was-working-yesterday/europa1400-patches/releases/download/shadowcadence-v0.2.0/shadowcadence-0.2.0.zip
+    sha256: d6e610bceee693bd9c498a2bc6f1717184c8896437eed32fb1ac23ad1e32bec7
+    version: 0.2.0
     requires:
       - e1400patch
     min_dependency_versions:
       e1400patch: 1.2.0
     category: graphics
     author: europa1400-community
-    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/shadowcadence-v0.1.0
+    homepage: https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/shadowcadence-v0.2.0
     description:
       en: >-
-        Updates time-of-day lighting in smaller steps to test smoother movement of projected shadows.
-        Each step also updates ambient light and fog. Experimental, for German Gold 2.06.
+        Interpolates projected shadows between time-of-day lighting updates and reduces directional and point-light
+        shadow cache tolerances tenfold. Shadows can lag the game clock by about one lighting update.
+        Experimental, for German Gold 2.06.
         Smoothness and frame-time impact have yet to be measured in-game.
         Enabled on installation. Launch through the manager's Play button.
         To disable, set shadowcadence=0 under [patches] in e1400patch/e1400patch.ini and restart the game.
       de: >-
-        Aktualisiert die tageszeitabhängige Beleuchtung in kleineren Schritten, um flüssigere Bewegungen
-        projizierter Schatten zu erproben. Jeder Schritt aktualisiert auch Umgebungslicht und Nebel.
+        Interpoliert projizierte Schatten zwischen Aktualisierungen der tageszeitabhängigen Beleuchtung und
+        senkt die Toleranzen des Schatten-Caches für Richtungs- und Punktlicht auf ein Zehntel.
+        Die Schatten können der Spieluhr um etwa eine Beleuchtungsaktualisierung hinterherlaufen.
         Experimentell, für die deutsche Gold-Version 2.06. Flüssigkeit und Auswirkungen auf die Frame-Zeiten
         wurden im Spiel noch nicht gemessen. Bei der Installation aktiviert. Über Spielen im Manager starten.
         Zum Deaktivieren shadowcadence=0 unter [patches] in e1400patch/e1400patch.ini setzen und das Spiel neu starten.

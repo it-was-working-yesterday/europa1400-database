@@ -34,9 +34,10 @@ This branch uses the [API 3 loader 1.2.0-rc.1](https://github.com/it-was-working
 If the manager offers a loader update, install it before launching the patch.
 Manager builds that support minimum dependency versions include the loader update when installing a module that requires it.
 
-[Shadow Cadence 0.1.0](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/shadowcadence-v0.1.0)
-is optional for German Gold 2.06 and enabled when installed. It updates time-of-day lighting in smaller steps
-to test smoother projected shadows. In-game smoothness and frame-time impact are still unmeasured.
+[Shadow Cadence 0.2.0](https://github.com/it-was-working-yesterday/europa1400-patches/releases/tag/shadowcadence-v0.2.0)
+is optional for German Gold 2.06 and enabled when installed. It interpolates projected shadows between lighting
+updates and reduces shadow cache tolerances tenfold. Shadows can lag the game clock by about one lighting update.
+In-game smoothness and frame-time impact are still unmeasured.
 Set `shadowcadence=0` under `[patches]` in `e1400patch/e1400patch.ini` and restart the game to disable it.
 
 Messagefilter 0.1.2 remains optional for German Gold 2.06. Enable it with

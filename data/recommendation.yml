@@ -53,8 +53,8 @@ elements:
       - patch: shadowcadence
         level: optional
         reason:
-          en: Tests smoother projected shadows by updating time-of-day lighting more often. In-game performance is still unmeasured.
-          de: Erprobt flüssigere projizierte Schatten durch häufigere Aktualisierung der tageszeitabhängigen Beleuchtung. Die Leistung im Spiel wurde noch nicht gemessen.
+          en: Tests smoother projected shadows by interpolating between lighting updates. In-game performance is still unmeasured.
+          de: Erprobt flüssigere projizierte Schatten durch Interpolation zwischen Beleuchtungsaktualisierungen. Die Leistung im Spiel wurde noch nicht gemessen.
       - patch: netfix
         level: recommended
         reason:
