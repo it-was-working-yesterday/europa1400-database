@@ -50,6 +50,11 @@ elements:
         reason:
           en: Experimental independent employee-notification filters; requires manual enabling and patched clients in multiplayer. In-game validation is pending.
           de: Experimentelle unabhängige Mitarbeitermeldungsfilter; manuelle Aktivierung und gepatchte Clients im Mehrspieler erforderlich. Prüfung im Spiel steht noch aus.
+      - patch: shadowcadence
+        level: optional
+        reason:
+          en: Tests smoother projected shadows by updating time-of-day lighting more often. In-game performance is still unmeasured.
+          de: Erprobt flüssigere projizierte Schatten durch häufigere Aktualisierung der tageszeitabhängigen Beleuchtung. Die Leistung im Spiel wurde noch nicht gemessen.
       - patch: netfix
         level: recommended
         reason:

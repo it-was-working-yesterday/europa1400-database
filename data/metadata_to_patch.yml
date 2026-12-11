@@ -98,3 +98,9 @@ elements:
       edition: gold
       version: v2.06
       language: de
+  - id: e1400patch_shadowcadence
+    patch: shadowcadence
+    metadata:
+      edition: gold
+      version: v2.06
+      language: de
